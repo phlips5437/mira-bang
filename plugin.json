@@ -1,0 +1,14 @@
+{
+  "name": "bang",
+  "version": "1.0.0",
+  "description": "Search the web and news and read pages through your own bang server.",
+  "userConfig": {
+    "token": {
+      "type": "string",
+      "title": "bang 令牌",
+      "description": "在 Mac 上从钥匙串 token/bang-worker 复制，每台设备只填一次。",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

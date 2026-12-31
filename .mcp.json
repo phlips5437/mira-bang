@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "bang": {
+      "type": "http",
+      "url": "https://bang-search.suntory.workers.dev/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.token}" }
+    }
+  }
+}
